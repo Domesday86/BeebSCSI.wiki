@@ -14,7 +14,7 @@ The 3 pin power header is to prevent damage from reversal and has a symmetrical 
 
 If you would like to upgrade the BeebSCSI firmware to the latest version, please see the following section of the source code guide for instructions:
 
-[How to upgrade the BeebSCSI firmware]()
+[How to upgrade the BeebSCSI firmware](https://github.com/simoninns/BeebSCSI/wiki/Source-Code-Guide#programming-and-upgrading-the-avr-firmware)
 
 ### Quick-start
 
