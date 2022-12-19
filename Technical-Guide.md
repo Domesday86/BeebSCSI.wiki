@@ -355,8 +355,8 @@ Since the disc program status, player status and user codes can only be determin
 
 #### Player status
 
-|**Disc name**|**Side**|**Status bytes (in hex)**|**ASCII player response**|
-|:----|:----|:----|:----|
+|**Disc name**|**Side**|**Status bytes (in hex)**| | | | |**ASCII player response**|
+|:----|:----|:----|:----|:----|:----|:----|:----|
 | | |**x1**|**x2**|**x3**|**x4**|**x5**| |
 |National ++|1|60|41|41|48|70|`AAHp|
 |National ++|2|60|46|41|48|70|`FAHp|
@@ -372,8 +372,8 @@ Since the disc program status, player status and user codes can only be determin
 
 #### User code
 
-|**Disc name**|**Side**|**Status bytes (in hex)**|**ASCII player response**|
-|:----|:----|:----|:----|
+|**Disc name**|**Side**|**Status bytes (in hex)**| | | | |**ASCII player response**|
+|:----|:----|:----|:----|:----|:----|:----|:----|
 | | |**x1**|**x2**|**x3**|**x4**|**x5**| |
 |National ++|1|31|3D|39|38|36|1=986|
 |National ++|2|31|3D|39|38|37|1=987|
